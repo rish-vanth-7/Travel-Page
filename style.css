@@ -1,0 +1,239 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+    cursor: url('pack.png'), auto; 
+  }
+
+html {
+  scroll-behavior: smooth; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  position: fixed;
+  left: -180px;   
+  top: 0;
+  width: 220px;
+  height: 100%;
+  background: gray;
+  transition: 0.4s;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+.navbar:hover {
+  left: 0; 
+  background: black;
+}
+
+.navbar ul {
+  list-style: none;
+}
+
+.navbar ul li {
+  margin: 20px 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  color: #ffcc00;
+}
+
+
+.center-text {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+#bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+  z-index: -1;  
+  border-radius: 20px;
+}
+
+.center-text .overlay {
+  position: relative;
+  z-index: 1;
+}
+
+.center-text h1 {
+  font-size: 60px;
+  font-weight: bold;
+  transition: 0.5s;
+}
+
+.center-text h1:hover {
+    -webkit-text-stroke: 2px #fff;
+    color: transparent;
+}
+
+.center-text p {
+  margin-top: 15px;
+  font-size: 20px;
+  font-style: italic;
+  text-shadow: 1px 1px 3px black;
+}
+
+
+#packages {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('House.jpg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#honeymoon {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('img.jpeg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+}
+
+#weddings {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('ben.jpeg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#services {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fff;
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+}
+
+#about {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('img.jpeg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+}
+
+#gallery {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(102, 180, 216);
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+}
+
+#blog {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('img.jpeg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+}
+
+#contact {
+  height: 100vh;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url('is.jpg');
+  border-bottom: 2px solid #444;
+  border-radius: 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+section h2 {
+  font-size: 40px;
+  margin-bottom: 2px;
+  font-style: oblique;
+  transition: 0.5s;
+
+}
+section h2:hover {
+    -webkit-text-stroke: 2px #fff;
+    color: transparent;
+}
+
+section p {
+  font-size: 20px;
+  max-width: 700px;
+  line-height: 1.6;
+  color: black;
+  font-style: italic;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.5s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.2) translateY(-10px); 
+}

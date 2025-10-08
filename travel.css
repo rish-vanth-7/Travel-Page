@@ -1,0 +1,391 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    display: flex;
+}
+
+
+.image-placeholder {
+    transition: transform 0.4s;
+}
+
+
+.tour-card:hover .image-placeholder {
+    transform: scale(1.1);
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 65px; 
+    background-color: #000000;
+    color: white;
+    overflow-x: hidden;
+    overflow-y: auto;
+    transition: width 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.sidebar:hover {
+    width: 250px;
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding-top: 50px;
+}
+
+.sidebar-nav li {
+    width: 100%;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.sidebar-nav a:hover {
+    background-color: #34495e;
+}
+
+.sidebar-nav .icon {
+    min-width: 25px;
+    font-size: 1.2rem;
+    margin-right: 20px;
+}
+
+.sidebar-nav .link-text {
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.sidebar:hover .link-text {
+    opacity: 1;
+    transition-delay: 0.1s;
+}
+
+
+.main-content {
+    margin-left: 65px;
+    width: calc(100% - 65px);
+}
+
+
+.page-section {
+    min-height: 100vh;
+    padding: 60px 40px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+#home {
+    position: relative;
+    overflow: hidden;
+    padding: 0; 
+}
+
+.background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    object-fit: cover;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.home-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+    padding: 30px;
+}
+
+.home-container h1 {
+    font-size: 5rem;
+    color: white; 
+}
+
+.home-container p {
+    font-size: 1.5rem;
+    color: white;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+
+
+.page-header {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    border-bottom: 3px solid #e67e22;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    align-self: flex-start;
+    width: 100%;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+.tour-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+
+.card-description {
+    padding: 20px;
+}
+
+.card-description h3 {
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+.card-description p {
+    line-height: 1.6;
+}
+
+
+.special-page-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 100%;
+}
+
+.special-page-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.special-page-text h2 {
+    margin-bottom: 15px;
+}
+
+.special-page-text p {
+    line-height: 1.8;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.destination-boxes {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.destination-box {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.box-image-placeholder {
+    height: 180px;
+    background-color: #ecf0f1;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #bdc3c7;
+}
+
+.destination-box h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.honeymoon-tag {
+    background-color: #e67e22;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+.image-placeholder {
+    position: relative;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+   
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+
+.tour-card:hover .card-overlay {
+    opacity: 1;
+}
+
+
+.image-placeholder {
+    height: 200px;
+    background-color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #bdc3c7;
+    font-size: 1.2rem;
+    transition: transform 0.4s ease;
+    
+    
+    background-size: cover;   
+    background-position: center; 
+}
+
+
+.tour-image-1 {
+    background-image: url('european adventures.jpeg'); 
+}
+
+.tour-image-2 {
+    background-image: url('images1.jpeg'); 
+}
+
+.tour-image-3 {
+    background-image: url('images2.jpeg'); 
+}
+
+.tour-image-4 {
+    background-image: url('images3.jpeg');
+}
+
+
+.package-image-1 {
+    background-image: url('images4.jpeg');
+}
+.package-image-2 {
+    background-image: url('pexels.jpeg');
+}
+.package-image-3 {
+    background-image: url('lux.jpeg');
+}
+.package-image-4 {
+    background-image: url('i.jpg');
+}
+
+
+.india-image-1 {
+    background-image: url('India-Golden-.jpg');
+}
+
+.india-image-2 {
+    background-image: url('images (1).jpeg');
+}
+
+.india-image-3 {
+    background-image: url('himalayan heights.jpg');
+}
+
+.india-image-4 {
+    background-image: url('goa-agonda-beach-1.jpg');
+}
+
+
+.honeymoon-image-1 {
+    background-image: url('images.jpeg');
+}
+
+.honeymoon-image-2 {
+    background-image: url('goa-agonda-beach-1.jpg');
+}
+
+.honeymoon-image-3 {
+    background-image: url('House.jpg');
+}
+
+
+.sidebar-logo {
+    padding: 20px 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.sidebar-logo img {
+    
+    width: 40px;
+    height: 40px;
+    object-fit: contain; 
+    transition: width 0.3s ease-in-out, height 0.3s ease-in-out;
+}
+
+
+.sidebar:hover .sidebar-logo img {
+    
+    width: 120px;
+    height: 60px;
+}
